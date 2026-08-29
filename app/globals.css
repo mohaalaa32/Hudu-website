@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0b0815;
+  color: #f3ead7;
+}
+
+::selection {
+  background-color: #c9a24b;
+  color: #120e1e;
+}
+
+/* Slim, quiet scrollbar that fits the night palette */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0815;
+}
+::-webkit-scrollbar-thumb {
+  background-color: #2d1f45;
+  border-radius: 999px;
+  border: 2px solid #0b0815;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Visible keyboard focus everywhere, on top of Tailwind's utilities */
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #e4c978;
+  outline-offset: 3px;
+  border-radius: 4px;
+}

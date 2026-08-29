@@ -1,0 +1,26 @@
+{
+  "name": "huda-love",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A love letter to Huda, in a hundred languages.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "gsap": "3.15.0",
+    "next": "16.3.3",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "three": "0.185.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "10.4.20",
+    "postcss": "8.4.47",
+    "tailwindcss": "3.4.13"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
